@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Candidate Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <h2>Cyber<span>Secure</span></h2>
+    <p>Demo Application</p>
+  </header>
+
+  <main class="form-container">
+    <h1>Candidate Details</h1>
+    <p class="subtitle">Enter sample information for this demo.</p>
+
+    <form id="candidateForm">
+
+      <label>1. Candidate Full Name</label>
+      <input type="text" placeholder="Enter full name" required>
+
+      <label>2. Age</label>
+      <input type="number" min="18" max="100" placeholder="Enter age" required>
+
+      <label>Gender</label>
+      <select required>
+        <option value="">Select Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+        <option>Prefer not to say</option>
+      </select>
+
+      <label>3. Date of Birth</label>
+      <input type="date" required>
+
+      <label>4. Contact Number</label>
+      <input type="tel" placeholder="Demo phone number" required>
+
+      <label>5. Alternative Number</label>
+      <input type="tel" placeholder="Alternative phone number">
+
+      <label>6. Graduation Completed Year</label>
+      <select required>
+        <option value="">Select Year</option>
+        <option>2019</option>
+        <option>2020</option>
+        <option>2021</option>
+        <option>2022</option>
+        <option>2023</option>
+        <option>2024</option>
+        <option>2025</option>
+        <option>2026</option>
+      </select>
+
+      <label>7. Qualification</label>
+      <select required>
+        <option value="">Select Qualification</option>
+        <option>B.Tech</option>
+        <option>B.Com</option>
+      </select>
+
+      <label>8. Branch</label>
+      <select required>
+        <option value="">Select Branch</option>
+        <option>CSE</option>
+        <option>IT</option>
+        <option>EEE</option>
+        <option>IOT</option>
+        <option>AIML</option>
+      </select>
+
+      <label>9. Aadhaar Number</label>
+      <input type="text" value="Not collected in this demo"
+        disabled>
+      <small>Real Aadhaar information is not requested or stored.</small>
+
+      <label>10. Marital Status</label>
+      <select required>
+        <option value="">Select Status</option>
+        <option>Married</option>
+        <option>Unmarried</option>
+      </select>
+
+      <button type="submit" class="primary-btn">
+        Submit
+      </button>
+    </form>
+
+    <div id="result" class="result" hidden>
+      <h2>FALTU CHU**ye</h2>
+      <p>This is a cybersecurity website demo.</p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
